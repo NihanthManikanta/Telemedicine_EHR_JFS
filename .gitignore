@@ -1,0 +1,95 @@
+# Build and Target directories
+backend/target/
+backend/out/
+target/
+out/
+build/
+dist/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# IDE - NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+.env.vault
+secrets.yml
+
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.sql
+
+# Gradle
+.gradle/
+gradle-app.setting
+gradle-wrapper.properties
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot
+.springBeans
+spring-boot-devtools.properties
+
+# Maven Wrapper
+.mvn/
+
+# Misc
+*.DS_Store
+.AppleDouble
+.LSOverride
